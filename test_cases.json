@@ -1,0 +1,21 @@
+
+[
+    {
+        "question": "What is Python?",
+        "answer": "Python is a high-level programming language.",
+        "reference": "Python is a popular high-level programming language.",
+        "context": "Python is an interpreted programming language used for software development."
+    },
+    {
+        "question": "What is SQL?",
+        "answer": "SQL is used to manage and query databases.",
+        "reference": "SQL is a language used to manage relational databases.",
+        "context": "SQL helps users retrieve, insert, update, and delete data in relational databases."
+    },
+    {
+        "question": "What is HTML?",
+        "answer": "HTML is used to structure web pages.",
+        "reference": "HTML is the standard markup language for web pages.",
+        "context": "HTML defines the structure and content of web pages."
+    }
+]
